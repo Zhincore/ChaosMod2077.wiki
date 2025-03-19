@@ -1,5 +1,7 @@
 Effect contributions are very welcome. Effects in this mod are coded in RedScript, ocassionaly with helper functions in native (Rust) or CET (Lua). If you want to code your custom effects in a different language, consider [making an addon](./Developing-Addons) instead.
 
+## Basics
+
 Effects are grouped by "topic" in subfolders of `scripts/redscript/effects/`. Every effect consists of two classes:
 
 - the **"info" class** extending the `ChaosEffect` base class
