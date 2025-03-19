@@ -20,7 +20,10 @@ You should have some stuff ready before you start developing:
 - **[Red Hot Tools](https://github.com/psiberx/cp2077-red-hot-tools)** (RHT) Recommended!
 - **[Rust](https://www.rust-lang.org/tools/install)** (only needed for developing native extensions).
 
-Also your "text editor" should have support for releveant languages, especially [Redscript](https://github.com/jac3km4/redscript-ide)) if you plan to change redscripts. Your code has to be properly formated when submitting a PR! For more info see the [Preparation](#Preparation) section.
+Also your "text editor" should have support for releveant languages, especially [Redscript](https://github.com/jac3km4/redscript-ide)) if you plan to change redscripts. For more info see the [Preparation](#Preparation) section.
+
+> [!NOTE]
+> Your code has to be properly formated (and runnable of course) when submitting a PR!
 
 ### Developing without Rust
 
