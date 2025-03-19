@@ -1,4 +1,4 @@
-Navigation
+**Navigation**
 ## [Home](./)
 ## [Developing](./Developing)
 - ## [Developing Effects](./Developing-Effects)
