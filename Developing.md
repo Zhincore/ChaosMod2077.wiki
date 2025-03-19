@@ -47,9 +47,6 @@ When developing this mod, this is the workflow that works for me, you can adapt 
   - [Install RedScript extension](https://github.com/jac3km4/redscript-ide).
   - Run the `.\download-libs.ps1` script.
 
-> [!NOTE]
-> Do NOT commit the generated `libs` folder.
-
 ### Playtesting
 
 1. If you changed natives (Rust) run `cargo build`.
