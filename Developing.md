@@ -61,7 +61,7 @@ When developing this mod, this is the workflow that works for me, you can adapt 
 > [!TIP]
 > If the game is already running, reloading scripts via RHT usually suffices. Effect metadata won't update, but runtime changes will.
 
-> [!NOTE]
+> [!WARNING]
 > Avoid running ~~`red-cli bundle`~~ in a development environment. It can cause issues when pressing **Install** in WolvenKit, requiring manual script removal.
 
 ## Utility Commands
