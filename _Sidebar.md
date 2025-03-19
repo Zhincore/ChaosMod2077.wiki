@@ -1,7 +1,4 @@
-[Home](./)
-
-[Developing](./Developing)
-
-[Developing Effects](./Developing-Effects)
-
-[Developing Addons](./Developing-Addons)
+- [Home](./)
+- [Developing](./Developing)
+  - [Developing Effects](./Developing-Effects)
+- [Developing Addons](./Developing-Addons)
