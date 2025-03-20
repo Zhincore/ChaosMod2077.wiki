@@ -68,6 +68,8 @@ The info class MUST override the `ActivateEffect` method shown above, but there 
   - Use `ChaosTimedType.Normal` for effects that should end after some time. Or `.Short` for very annoying(?) effects.
   - **Default:** `return ChaosTimedType.Instant` - the effect doesn't last and `OnStop` is called immediately.
 
+Other methods that can be useful for addons can be overridden, see [`scripts/redscript/effects/ChaosEffect.reds`](../blob/master//scripts/redscript/effects/ChaosEffect.reds). In the base mod the above mentioned methods should suffice.
+
 ## Effect Runtime
 
 The runtime class must override `OnStart` method, that is called when the effect starts. Instant effects usually don't need any other methods, but timed effects also need `OnStop`, which is called when the effect ends and should do the "clean up".
