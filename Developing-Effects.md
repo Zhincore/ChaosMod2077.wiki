@@ -75,3 +75,5 @@ Other methods that can be useful for addons can be overridden, see [`scripts/red
 The runtime class must override `OnStart` method, that is called when the effect starts. Instant effects usually don't need any other methods, but timed effects also need `OnStop`, which is called when the effect ends and should do the "clean up".
 
 There is also the `OnUpdate` method which is called on every timer update (~60 times a second). However, if your effect runs periodically, you might often want to have control over the delay, see [Spammy Vehicle Doors effect](../blob/master/scripts/redscript/effects/vehs/SpammyVehDoors.reds) for an example of a periodic effect.
+
+// **TODO:** Describe support services
