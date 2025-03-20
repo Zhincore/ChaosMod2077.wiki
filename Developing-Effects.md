@@ -1,4 +1,4 @@
-Effect contributions are very welcome. Effects in this mod are coded in RedScript, ocassionaly with helper functions in native (Rust) or CET (Lua). If you want to code your custom effects in a different language, consider [making an addon](./Developing-Addons) instead.
+Effect contributions are very welcome. Effects in this mod are coded in RedScript, ocassionaly with helper functions in native (Rust) or CET (Lua). If you want to code your custom effects in a different language, you can [make an addon](./Developing-Addons) instead. (But please consider contributing <3)
 
 ## Basics
 
