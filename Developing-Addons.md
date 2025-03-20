@@ -1,8 +1,10 @@
 If you want to release a set of custom effects as your own mod (e.g., to add effects compatible with another mod) or use Lua, creating an addon is the best approach.
 
-For RedScript-based addons, effects function exactly like non-addon effects. See [Developing Effects](./Developing-Effects) for details.
+In this context, an addon is simply **a mod that depends on Chaos Mod**, primarily for adding new effects (or potentially doing other unsupported things, hehe).
 
-Below is an example of an addon in CET Lua. Most of the logic is the same as a [RedScript effect](./Developing-Effects).
+For **RedScript-based addons**, effects function exactly like non-addon effects. See [Developing Effects](./Developing-Effects) for details.
+
+Below is an example of an addon in **CET Lua**. Most of the logic is the same as a [RedScript effect](./Developing-Effects).
 LuaLS typings are defined in [scripts/cet/effect.lua](../blob/master/scripts/cet/effect.lua), use them to see what properties are available.
 
 ```lua
